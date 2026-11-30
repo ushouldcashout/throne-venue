@@ -230,14 +230,18 @@
   "2026-11-24": {
    "volumeUsd": 0,
    "feeUsd": 0
+  },
+  "2026-11-30": {
+   "volumeUsd": 0,
+   "feeUsd": 0
   }
  },
  "stats": {
   "tvlUsd": 198.211876200362,
   "volumeUsd": 0,
-  "volume30dUsd": 382.662904,
+  "volume30dUsd": 278.87440300000003,
   "aprPct": 0,
   "feesUsd": 0
  },
- "updated": "2026-11-29T23:20:37.484Z"
+ "updated": "2026-11-30T04:27:42.490Z"
 }
