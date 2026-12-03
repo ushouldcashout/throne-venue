@@ -238,10 +238,11 @@
  },
  "stats": {
   "tvlUsd": 494.90180895285806,
+  "activeTvlUsd": 494.90180895285806,
   "volumeUsd": 0,
-  "volume30dUsd": 278.87440300000003,
+  "volume30dUsd": 278.874403,
   "aprPct": 0,
   "feesUsd": 0
  },
- "updated": "2026-12-02T04:15:42.783Z"
+ "updated": "2026-12-03T04:00:28.610Z"
 }
