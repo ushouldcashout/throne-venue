@@ -250,7 +250,8 @@
   "volumeUsd": 0,
   "volume30dUsd": 0,
   "aprPct": 0,
-  "feesUsd": 0
+  "feesUsd": 0,
+  "rateFeesUsd": 0
  },
- "updated": "2026-12-20T10:28:04.799Z"
+ "updated": "2026-12-20T15:47:45.529Z"
 }
